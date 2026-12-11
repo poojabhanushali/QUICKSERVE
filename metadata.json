@@ -1,0 +1,6 @@
+{
+  "name": "QuickServe — Home Service Booking",
+  "description": "Interactive QuickServe MOB-015 mobile booking simulator, local persistent database engine, Flutter source explorer, and project exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
